@@ -5,6 +5,10 @@
     2. git pull
 ````
 * Ensure that no uncommitted changes in **stable** branch. If any changes push to respective repository
+* Merge changes from master
+````java
+   git merge master
+````
 * Change version name to respective release version(e.g 1.0.0-rc1) in build.gradle
 * If it final release you must increment version code by one(if version code is 3, changed to 4).
 * Push the changes 
