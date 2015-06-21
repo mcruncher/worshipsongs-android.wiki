@@ -5,6 +5,25 @@
     2. git pull
 ````
 * Ensure that no uncommitted changes in **stable** branch. If any changes push to respective repository
+* Change version name to respective release version(e.g 1.0.0-rc1) in build.gradle
+* If it final release you must increment version code by one(if version code is 3, changed to 4).
+* Push the changes 
+````java
+     * git push
+````
+* Create tag
+````java
+     * git tag -a <vx.x.x> -m"<message>"
+````
+* Push tag 
+````java
+     * git push origin --tags
+````
+* To list tags
+````java
+     * git tag -l
+````
+
 
 
 
