@@ -28,7 +28,7 @@
       git tag -l
 ````
 
-
+NOTE: Do not merge anything from stable to master
 
 
 
