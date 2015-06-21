@@ -1,8 +1,8 @@
 * Go to project root directory.
 * Execute below command
 ````java
-    1. git checkout stable
-    2. git pull
+    git checkout stable
+    git pull
 ````
 * Ensure that no uncommitted changes in **stable** branch. If any changes push to respective repository
 * Merge changes from master
@@ -13,19 +13,19 @@
 * If it final release you must increment version code by one(if version code is 3, changed to 4).
 * Push the changes 
 ````java
-     * git push
+      git push
 ````
 * Create tag
 ````java
-     * git tag -a <vx.x.x> -m"<message>"
+     git tag -a <vx.x.x> -m"<message>"
 ````
 * Push tag 
 ````java
-     * git push origin --tags
+      git push origin --tags
 ````
 * To list tags
 ````java
-     * git tag -l
+      git tag -l
 ````
 
 
