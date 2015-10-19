@@ -16,7 +16,8 @@
       git push
 ````
 * Update bundle database
-   Go to terminal and navigate to project root directory. Execute below command
+   
+     Go to terminal and navigate to project root directory. Execute below command
 ````java
       ./bundle-db.sh
 ````
