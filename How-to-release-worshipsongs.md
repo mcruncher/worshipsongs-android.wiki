@@ -15,6 +15,11 @@
 ````java
       git push
 ````
+* Update bundle database
+   Go to terminal and navigate to project root directory. Execute below command
+````java
+      ./bundle-db.sh
+````
 * Create tag
 ````java
      git tag -a <vx.x.x> -m"<message>"
