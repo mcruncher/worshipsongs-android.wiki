@@ -36,5 +36,14 @@
 
 NOTE: Do not merge anything from stable to master
 
+````java
+    Conflicts during merge
+    git fetch origin develop
+    git checkout feature/***
+    git merge FETCH_HEAD
+    git commit
+    git push origin HEAD
+````
+
 
 
